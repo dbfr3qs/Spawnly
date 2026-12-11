@@ -10,8 +10,8 @@
   },
   "dependencies": {
     "@spawnly/sdk": "file:../../sdks/typescript",
-    "@flue/runtime": "^0.7.0",
-    "@flue/cli": "^0.7.0"
+    "@flue/runtime": "^2.3.1",
+    "@flue/cli": "^2.3.1"
   },
   "overrides": {
     "@earendil-works/pi-ai": "0.78.1",
