@@ -33,7 +33,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
     <!-- Locked to the Keycloak baked into the root Dockerfile (26.4.7). -->
-    <keycloak.version>26.4.7</keycloak.version>
+    <keycloak.version>26.7.2</keycloak.version>
     <junit.version>5.10.2</junit.version>
     <wiremock.version>3.9.1</wiremock.version>
     <nimbus.version>9.40</nimbus.version>
